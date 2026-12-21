@@ -1,0 +1,113 @@
+.leaflet-popup-content-wrapper {
+    border-radius:12px;
+}
+
+.leaflet-popup-content {
+    margin:14px;
+    max-height:68vh;
+    overflow-y:auto;
+}
+
+.session-popup {
+    width:320px;
+    max-width:calc(100vw - 90px);
+    font:13px/1.5 system-ui,sans-serif;
+}
+
+.session-popup h3 {
+    font-size:16px;
+    margin:0 0 5px;
+}
+
+.session-meta {
+    color:#596b75;
+    font-size:11px;
+    overflow-wrap:anywhere;
+}
+
+.session-badge {
+    display:inline-block;
+    border-radius:99px;
+    background:#e9eff2;
+    padding:2px 8px;
+    margin:4px 0 9px;
+    font-weight:600;
+}
+
+.metric {
+    margin:9px 0 12px;
+}
+
+.metric-heading {
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    font-size:12px;
+}
+
+.metric-heading strong {
+    font-size:12px;
+}
+
+.metric svg {
+    display:block;
+    width:100%;
+    height:62px;
+    overflow:visible;
+}
+
+.metric-foot {
+    display:flex;
+    justify-content:space-between;
+    color:#5a6b76;
+    font-size:10px;
+    gap:5px;
+}
+
+.legend-popup {
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    font-size:10px;
+    color:#53646e;
+}
+
+.legend-popup span {
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+}
+
+.pop-dot {
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    display:inline-block;
+}
+
+.popup-notes {
+    padding:8px;
+    background:#f2f5f6;
+    border-radius:6px;
+    font-size:11px;
+    margin-top:9px;
+    overflow-wrap:anywhere;
+}
+
+.popup-link {
+    display:block;
+    margin-top:10px;
+    font-weight:600;
+}
+
+.map-note {
+    color:#64737b;
+    font-size:12px;
+}
+
+.popup-svg text {
+    font-family:system-ui,sans-serif;
+}
+
+
+.popup-notes { white-space: pre-line; }
