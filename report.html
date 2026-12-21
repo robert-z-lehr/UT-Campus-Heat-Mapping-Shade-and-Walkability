@@ -1,1 +1,63 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Written report | UT Austin Campus Heat Mapping</title><link rel="stylesheet" href="style.css"></head><body><header><small>UT AUSTIN · KESTREL 5400 · FALL 2026</small><h1>Campus Heat Mapping, Shade &amp; Walkability</h1><p>Pedestrian-scale field observations and research analysis</p></header><nav aria-label="Site navigation"><a href="index.html" >Notebook & visuals</a><a href="report.html" aria-current="page">Written report</a><a href="map.html" >Interactive map</a><a href="visuals.html">Plots &amp; tables</a></nav><main><article><h2>UT Austin campus Kestrel field-data report</h2><p><strong>Status:</strong> Summary extracted from the executed notebook's final Markdown report. This is not a separately authored or approved departmental report.</p><h3>Dataset and exclusions</h3><p>36 CSV files contained 50 sessions and 5,933 readings. Three sessions from reported defective instrument 3080884 were excluded. The analysis retains 47 sessions, 5,563 readings, and two instruments. Exposure groups: Sun (10), Shade (16), Mixed (11), Unknown (10).</p><h3>Measurements</h3><p>Overall means, weighting each retained session equally: air temperature 92.10 °F; globe temperature 103.71 °F; wet bulb temperature 78.35 °F; wet bulb globe temperature 86.02 °F; relative humidity 56.49%; wind speed 2.31 mph; heat index 103.65 °F; dew point 73.46 °F; natural wet bulb 80.33 °F; thermal work limit 173.15 W/m².</p><h3>Analysis outputs</h3><p>The executed notebook includes distributions for ten original metrics, within-session trajectories, globe-versus-air temperature scatterplots, three-dimensional plots of temperature and wind, and a location map. The complete plots have not yet been deployed to this site.</p><h3>Limitations</h3><ul><li>Exposure labels are provisional; notes, photo timestamps and instrument placement require independent validation.</li><li>Instrument 3080884 was excluded following a reported malfunction. Other quality issues were flagged but not excluded.</li><li>Some sessions may not have reached thermal equilibrium.</li><li>Sessions are observational and may be correlated in time and space; temperature, shade, wind, surface and location are potential confounders.</li><li>Repeated five-second readings within a session are not independent replicates; reported tables use session means.</li><li>These observations do not establish a causal shade effect.</li><li>Location markers are original, unverified coordinates; points are not an interpolated continuous campus heat map.</li></ul><p><a href="map.html">View the interactive campus location map</a>.</p></article></main><footer>Source: Kestrel field observations, executed Jupyter notebook · <a href="https://github.com/robert-z-lehr/UT-Campus-Heat-Mapping-Shade-and-Walkability---Notebook-Analyses">GitHub repository</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Written report | UT Austin Campus Heat Mapping</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<small>UT AUSTIN · KESTREL 5400 · FALL 2026</small>
+<h1>Campus Heat Mapping, Shade &amp; Walkability</h1>
+<p>Pedestrian-scale field observations and research analysis</p>
+</header>
+<nav aria-label="Site navigation">
+<a href="index.html" >Notebook & visuals</a>
+<a href="report.html" aria-current="page">Written report</a>
+<a href="map.html" >Interactive map</a>
+<a href="visuals.html">Plots &amp; tables</a>
+</nav>
+<main>
+<article>
+<h2>UT Austin campus Kestrel field-data report</h2>
+<p>This summary describes the reviewed September 2026 notebook data. The departmental report is a separate document.</p>
+<h3>Dataset and exclusions</h3>
+<p>Three sessions from instrument 3080884 were excluded following a reported malfunction. The October 23 sequential comparisons are outside the campaign.</p>
+<div class="grid" id="counts">
+</div>
+<div class="grid" id="groups">
+</div>
+<h3>Measurements</h3>
+<p>All eligible sessions carry equal weight. The <a href="visuals.html#session-table">reviewed table</a> includes session means and five summary statistics.</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Mean</th>
+</tr>
+</thead>
+<tbody id="means">
+</tbody>
+</table>
+<h3>Limitations</h3>
+<ul>
+<li>Exposure labels reflect field review. Unknown labels remain in overall means and are excluded from sun–shade comparisons.</li>
+<li>Some sessions may not have reached thermal equilibrium.</li>
+<li>Nearby sessions may share weather and site conditions. The observed differences cannot establish a causal effect of shade.</li>
+<li>Five-second readings within a session are repeated measurements.</li>
+<li>Markers show recorded coordinates. Conditions between sites have not been estimated.</li>
+</ul>
+<p id="coverage">
+</p>
+<a href="map.html">View the interactive campus location map</a>
+</article>
+</main>
+<footer>Source: Kestrel field observations, executed Jupyter notebook · <a href="https://github.com/robert-z-lehr/UT-Campus-Heat-Mapping-Shade-and-Walkability---Notebook-Analyses">GitHub repository</a>
+</footer>
+<script src="heat-map/campaign.js">
+</script>
+<script src="heat-map/summary.js">
+</script>
+</body>
+</html>

@@ -17,3 +17,4 @@ Open ../map.html with the surrounding folder intact. Leaflet and OpenStreetMap t
 - table.js renders all exported metrics and highlights a linked session. Summary rows retain the full cohort during searches.
 
 The September 11, 14, 15 and 16 campaign excludes device 3080884 and October comparisons. The September 11 11:27:25 and September 15 11:48:09 sessions lack coordinates. Both contribute to overall statistics. Older notebook figures remain historical.
+- summary.js populates the overview and report pages. Keep master_inventory.csv alongside the two session exports for the campaign totals.
