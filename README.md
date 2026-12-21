@@ -1,6 +1,6 @@
 # UT Campus Heat Mapping, Shade and Walkability
 
-[Interactive map](https://robert-z-lehr.github.io/UT-Campus-Heat-Mapping-Shade-and-Walkability/map.html) · [Study overview](https://robert-z-lehr.github.io/UT-Campus-Heat-Mapping-Shade-and-Walkability/) · [Figures and session table](https://robert-z-lehr.github.io/UT-Campus-Heat-Mapping-Shade-and-Walkability/visuals.html#session-table) · [Study limitations](https://robert-z-lehr.github.io/UT-Campus-Heat-Mapping-Shade-and-Walkability/report.html)
+[Interactive map](https://robert-z-lehr.github.io/UT-Campus-Heat-Mapping-Shade-and-Walkability/)
 
 The September 2026 field campaign retained 49 sessions at UT Austin. Two lack coordinates. They contribute to the table and overall statistics. The map shows 47 markers. Of all 49 sessions, 47 have a known sun or shade classification. Those two sets of 47 differ.
 
